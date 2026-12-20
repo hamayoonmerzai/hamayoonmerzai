@@ -33,7 +33,7 @@ These are privacy-safe evaluation examples. For a tailored commercial version, [
 
 WordPress, HTML, CSS, JavaScript, database management, reporting dashboards, Microsoft Office, IT support, website localization, documentation, public relations, administration and Dari–English interpreting.
 
-I am open to project-based work and professional collaboration with national and international organizations.
+I am open to project-based work and professional collaboration with national and international organizations, NGOs and recruitment teams. [Career and recruitment profile](https://hmerzai-portfolio.netlify.app/en/career/).
 
 ## Let's work together
 
